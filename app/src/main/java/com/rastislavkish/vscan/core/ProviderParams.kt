@@ -45,7 +45,6 @@ data class ProviderParams(
                     "vscan-gpt-5.5" to "gpt-5.5",
                     "vscan-gpt-5.4" to "gpt-5.4",
                     "vscan-gpt-5.4-mini" to "gpt-5.4-mini",
-                    "vscan-gpt-5.4-pro" to "gpt-5.4-pro",
                     ),
                 ),
             ProviderParams("Anthropic",
