@@ -16,6 +16,7 @@
 
 package com.rastislavkish.vscan.ui.providerpresetselectionactivity
 
+import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import android.content.Intent
@@ -40,6 +41,7 @@ class ProviderPresetSelectionActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
         setContentView(R.layout.activity_provider_preset_selection)
 
         providerParamsListAdapter=ProviderParamsListAdapter(this)

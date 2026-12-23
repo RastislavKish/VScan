@@ -16,6 +16,7 @@
 
 package com.rastislavkish.vscan.ui.textinputactivity
 
+import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import android.content.Intent
@@ -45,6 +46,7 @@ class TextInputActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
         setContentView(R.layout.activity_text_input)
 
         input=try {

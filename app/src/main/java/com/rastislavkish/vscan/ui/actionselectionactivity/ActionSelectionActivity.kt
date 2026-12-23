@@ -16,6 +16,7 @@
 
 package com.rastislavkish.vscan.ui.actionselectionactivity
 
+import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 
@@ -63,6 +64,7 @@ class ActionSelectionActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
         setContentView(R.layout.activity_action_selection)
 
         configManager=ConfigManager.getInstance(this)
