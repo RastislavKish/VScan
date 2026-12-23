@@ -30,8 +30,8 @@ The current test classes are the default Android template stubs — there is no 
 
 The central domain concept is a **Config** (`core/Config.kt`) — the README calls these "cognitive tools." A Config bundles everything needed for one scanning purpose: camera choice, resolution, flashlight mode, the system/user prompts, the model, max completion tokens, and reasoning effort. The app ships two immutable built-in configs created in code by `ConfigManager`:
 
-- **Base** (id `-1`): general "What's in the image?" using `vscan-gpt-4o`.
-- **File description** (id `-3`): generates filenames for saved images, using `vscan-gpt-4o-mini`.
+- **Base** (id `-1`): general "What's in the image?" using `vscan-gpt-6.2-sol`.
+- **File description** (id `-3`): generates filenames for saved images, using `vscan-gpt-6-luna`.
 
 These two cannot be edited; users derive their own configs from them. `ConfigManager.loadImplementation()` always re-injects fresh copies of both on load, so editing their definitions in code is how you change the built-in behavior.
 

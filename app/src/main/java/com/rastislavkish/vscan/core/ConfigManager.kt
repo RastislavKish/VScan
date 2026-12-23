@@ -150,12 +150,20 @@ class ConfigManager(
         return maxUsedId+1
         }
 
-    private fun baseConfig(): Config = Config()
+    // The models are set here rather than through the Config defaults, because default values are omitted during serialization.
+    // Changing the default model in Config would silently change the model of the existing user configs.
+    private fun baseConfig(): Config {
+        return Config()
+        .withModel("vscan-gpt-6.2-sol")
+        .withMaxCompletionTokens(4000) // The model always reasons, the limit needs to cover the reasoning tokens as well
+        .withReasoningEffort(ReasoningEffort.LOW)
+        }
     private fun fileDescriptionConfig(): Config {
         return Config()
         .withId(-3)
         .withUserPrompt("Generate a few word description of this image, which could serve as its filename in Pictures folder. Answer with the filename only, no comments and omit the extension.")
-        .withModel("vscan-gpt-4o-mini")
+        .withModel("vscan-gpt-6-luna")
+        .withReasoningEffort(ReasoningEffort.NONE)
         .withName("File description")
         }
 
