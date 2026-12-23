@@ -62,7 +62,7 @@ class TabAdapter(context: Context) {
     get
 
     fun resetActiveConfig() {
-        activeConfig=configManager.getConfig(activeConfig.id) ?: Config()
+        activeConfig=configManager.getConfig(activeConfig.id) ?: configManager.getBaseConfig()
         }
     fun resetConversation() {
         conversation=Conversation(
