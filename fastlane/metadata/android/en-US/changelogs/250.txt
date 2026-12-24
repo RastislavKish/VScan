@@ -1,0 +1,6 @@
+- Updated and expanded the model catalog to include the latest models from OpenAI, Anthropic and Google, but also the new Mistral 5 models, the latest Qwens, or the new GLM models.
+- Added Cerebras support for ultra-fast inference.
+- The pre-defined Configs - the base config and the file description config now use the OpenAI GPT 6.2 Sol and GPT 6 Luna, as GPT 4O and GPT 4O mini will be deprecated in January of 2027. Make sure to map these to your configured OpenAI provider if you use the default configuration.
+- Fixed UI layout on Android 15+. Components should no longer be drawn behind the system notification bar and the navigation bar.
+- Fixed the Mistral preset base URL, which now points to the Mistral's OpenAI endpoint. Please update the base URL to https://api.mistral.ai/openai/v1 if you have set up the provider already.
+
