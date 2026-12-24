@@ -155,7 +155,7 @@ class ConfigManager(
     private fun baseConfig(): Config {
         return Config()
         .withModel("vscan-gpt-6.2-sol")
-        .withMaxCompletionTokens(4000) // The model always reasons, the limit needs to cover the reasoning tokens as well
+        .withMaxCompletionTokens(3700) // The model always reasons, the limit needs to cover the reasoning tokens as well
         .withReasoningEffort(ReasoningEffort.LOW)
         }
     private fun fileDescriptionConfig(): Config {
