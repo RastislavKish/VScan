@@ -83,7 +83,7 @@ data class ProviderParams(
                     ),
                 ),
             ProviderParams("Mistral",
-                "https://api.mistral.ai/v1",
+                "https://api.mistral.ai/openai/v1",
                 mapOf(
                     "vscan-mistral-5-flash" to "mistral-5-flash",
                     "vscan-mistral-5-nano" to "mistral-5-nano",
