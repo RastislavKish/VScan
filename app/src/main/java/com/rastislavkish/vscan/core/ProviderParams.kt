@@ -89,7 +89,6 @@ data class ProviderParams(
                     "vscan-mistral-5-nano" to "mistral-5-nano",
                     "vscan-mistral-large-4" to "mistral-large-4-0",
                     "vscan-mistral-small-4" to "mistral-small-2603",
-                    "vscan-mistral-ocr-3" to "mistral-ocr-2512",
                     "vscan-ministral-3-14b" to "ministral-14b-2512",
                     "vscan-ministral-3-8b" to "ministral-8b-2512",
                     "vscan-ministral-3-3b" to "ministral-3b-2512",
